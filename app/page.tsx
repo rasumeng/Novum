@@ -1,0 +1,131 @@
+'use client';
+
+import Link from 'next/link';
+import { useFadeUpObserver } from '@/lib/animations';
+import styles from './home.module.css';
+
+export default function Home() {
+  useFadeUpObserver();
+
+  return (
+    <>
+      <section className={styles.hero}>
+        <div className={styles.heroGlow}></div>
+        <p className={styles.heroEyebrow}>Robert A. Asumeng</p>
+        <h1 className={styles.heroHeading}>
+          
+          <em>Novum</em>
+        </h1>
+        <p className={styles.heroTagline}>Novum — new perspectives.</p>
+        <p className={styles.heroDesc}>
+          Innovative tools and ideas built for people — rooted in purpose, not profit.
+          Looking past the world's standard and building something better.
+        </p>
+        <div className={styles.heroCta}>
+          <Link href="/projects" className="btn-primary">Explore Projects</Link>
+          <Link href="/about" className="btn-outline">About Robert</Link>
+        </div>
+      </section>
+
+      <div className={styles.marqueeStrip}>
+        <div className={styles.marqueeTrack}>
+          <span className={styles.accent}>Novum</span>
+          <span>·</span>
+          <span>Look Past the Defaults</span>
+          <span>·</span>
+          <span className={styles.accent}>Resume — Free Tool</span>
+          <span>·</span>
+          <span>For. People.</span>
+          <span>·</span>
+          <span className={styles.accent}>COMING SOON</span>
+          <span>·</span>
+          <span>Built For People</span>
+          <span>·</span>
+          <span className={styles.accent}>Novum</span>
+          <span>·</span>
+          <span>Look Past the Defaults</span>
+          <span>·</span>
+          <span className={styles.accent}>Resume — Free Tool</span>
+          <span>·</span>
+          <span>Free. Always.</span>
+          <span>·</span>
+          <span className={styles.accent}>COMING SOON</span>
+          <span>·</span>
+          <span>Built For People</span>
+          <span>·</span>
+        </div>
+      </div>
+
+      <section className={styles.aboutStrip}>
+        <div className="fade-up">
+          <p className={styles.aboutQuote}>
+            "So we fix our eyes not on what is seen, but what is unseen, since what is seen is temporary, but what is unseen is eternal. —2 Corinthians 4:16"
+          </p>
+        </div>
+        <div className="fade-up">
+          <p className="section-label">The Mission</p>
+          <div className={styles.aboutRight}>
+            <p>Novum is built on a simple conviction: the world defaults to a narrow view of what people can be and do. We're here to challenge that — one innovation at a time.</p>
+            <p>Rooted in faith and a commitment to serving others the way Christ served, every project under this brand exists to add genuine value to others' lives.</p>
+          </div>
+          <Link href="/about" className="btn-outline">Read More About Robert</Link>
+        </div>
+      </section>
+
+      <section className={styles.projectsPreview}>
+        <div className={styles.projectsHeader}>
+          <div>
+            <p className="section-label">Projects</p>
+            <h2 className="section-title">Real tools.<br/><em>Real impact.</em></h2>
+          </div>
+          <Link href="/projects" className="btn-outline">View All Projects</Link>
+        </div>
+
+        <div className={styles.projectsGrid}>
+          <Link href="/projects/resume" className={`${styles.projectCard} fade-up`}>
+            <p className={styles.projectAbbr}>RES &nbsp;·&nbsp; Resume</p>
+            <h3 className={styles.projectName}>Resume</h3>
+            <p className={styles.projectDesc}>A free tool to help you present yourself as more than a list of bullet points — because you are.</p>
+            <div className={styles.projectFooter}>
+              <span className={`${styles.badge} ${styles.badgeLive}`}>Live</span>
+              <span className={styles.cardArrow}>→</span>
+            </div>
+          </Link>
+
+          <div className={`${styles.projectCard} ${styles.placeholder} fade-up`} style={{ animationDelay: '0.2s' }}>
+            <p className={styles.projectAbbr}>NVM &nbsp;·&nbsp; More</p>
+            <h3 className={styles.projectName}>More on the way.</h3>
+            <p className={styles.projectDesc}>New projects in development. Every one of them free. Every one built with purpose.</p>
+            <div className={styles.projectFooter}>
+              <span className={`${styles.badge} ${styles.badgeSoon}`}>In Progress</span>
+            </div>
+          </div>
+
+          <div className={`${styles.projectCard} ${styles.placeholder} fade-up`} style={{ animationDelay: '0.2s' }}>
+            <p className={styles.projectAbbr}>NVM &nbsp;·&nbsp; More</p>
+            <h3 className={styles.projectName}>More on the way.</h3>
+            <p className={styles.projectDesc}>New projects in development. Every one of them free. Every one built with purpose.</p>
+            <div className={styles.projectFooter}>
+              <span className={`${styles.badge} ${styles.badgeSoon}`}>In Progress</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className={styles.statsBar}>
+        <div className="fade-up">
+          <div className={styles.statNum}>pip <span>install</span></div>
+          <div className={styles.statLabel}>One Command to Start</div>
+        </div>
+        <div className="fade-up">
+          <div className={styles.statNum}>2<span>+</span></div>
+          <div className={styles.statLabel}>Projects</div>
+        </div>
+        <div className="fade-up">
+          <div className={styles.statNum}>100<span>%</span></div>
+          <div className={styles.statLabel}>Free, Always</div>
+        </div>
+      </div>
+    </>
+  );
+}

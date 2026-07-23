@@ -1,0 +1,318 @@
+.pageHero {
+  padding: 7rem 4rem 5rem;
+  border-bottom: 0.5px solid var(--purple-dim);
+  position: relative;
+  overflow: hidden;
+}
+
+.pageHeroGlow {
+  position: absolute;
+  top: -20%;
+  right: -5%;
+  width: 550px;
+  height: 550px;
+  background: radial-gradient(circle, rgba(139,124,255,0.05) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.pageHeroLabel {
+  font-size: 17px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pageHeroLabel::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 0.5px;
+  background: var(--purple);
+  opacity: 0.6;
+}
+
+.pageHero h1 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(48px, 8vw, 96px);
+  font-weight: 300;
+  line-height: 0.95;
+  color: var(--starlight);
+  margin-bottom: 2rem;
+}
+
+.pageHero h1 em {
+  font-style: italic;
+  color: var(--purple);
+}
+
+.pageHeroSub {
+  font-size: 17px;
+  color: var(--text-muted);
+  max-width: 480px;
+  line-height: 1.85;
+}
+
+.filterBar {
+  padding: 1.5rem 4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 0.5px solid var(--purple-dim);
+  background: var(--navy-2);
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+
+.filterLabel {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-right: 0.5rem;
+}
+
+.filterBtn {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border: 0.5px solid var(--purple-dim);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.filterBtn:hover,
+.filterBtn.active {
+  border-color: var(--purple);
+  color: var(--purple);
+  background: rgba(139,124,255,0.06);
+}
+
+.projectsSection {
+  padding: 0 4rem 5rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.projectsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.projectRow {
+  display: grid;
+  grid-template-columns: 120px 1fr 200px;
+  gap: 2rem;
+  align-items: center;
+  padding: 2.5rem 0;
+  border-bottom: 0.5px solid var(--purple-dim);
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.projectRow::before {
+  content: '';
+  position: absolute;
+  left: -2rem;
+  right: -2rem;
+  top: 0;
+  bottom: 0;
+  background: rgba(139,124,255,0.025);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.projectRow:hover::before {
+  opacity: 1;
+}
+
+.projectRow:hover .rowName {
+  color: var(--purple);
+}
+
+.rowAbbr {
+  font-size: 20px;
+  padding: 20px 20px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--purple);
+}
+
+.rowName {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--starlight);
+  line-height: 1.1;
+  transition: color 0.2s;
+}
+
+.rowName small {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 300;
+  margin-top: 0.4rem;
+  letter-spacing: 0;
+}
+
+.rowDownloads {
+  text-align: center;
+}
+
+.rowDlCount {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--starlight);
+  line-height: 1;
+}
+
+.rowDlLabel {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+.rowStatus {
+  display: flex;
+  padding: 0.5rem 0.5rem;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.badge {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.badgeSoon {
+  background: rgba(139,124,255,0.08);
+  padding: 8px 16px;
+  color: var(--purple);
+  border: 0.5px solid rgba(139,124,255,0.28);
+}
+
+.badgeLive {
+  background: rgba(97,196,125,0.08);
+  padding: 8px 16px;
+  color: #7DD4A0;
+  border: 0.5px solid rgba(97,196,125,0.28);
+}
+
+.badgeProgress {
+  background: rgba(139,124,255,0.15);
+  padding: 8px 16px;
+  color: var(--purple);
+  border: 0.5px solid rgba(139,124,255,0.4);
+}
+
+.rowArrow {
+  font-size: 18px;
+  color: var(--purple);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.projectRow:hover .rowArrow {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+.projectRowPlaceholder {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.comingSoonBanner {
+  margin-top: 4rem;
+  border: 0.5px dashed rgba(139,124,255,0.2);
+  padding: 3rem;
+  background: var(--navy-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.bannerText h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--starlight);
+  margin-bottom: 0.5rem;
+}
+
+.bannerText p {
+  font-size: 13px;
+  color: var(--text-muted);
+  max-width: 380px;
+  line-height: 1.75;
+}
+
+.statsRow {
+  padding: 4rem;
+  background: var(--navy-2);
+  border-top: 0.5px solid var(--purple-dim);
+  display: flex;
+  gap: 5rem;
+  flex-wrap: wrap;
+}
+
+.statNum {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 52px;
+  font-weight: 300;
+  color: var(--starlight);
+  line-height: 1;
+}
+
+.statNum span {
+  color: var(--purple);
+}
+
+.statLabel {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-top: 6px;
+}
+
+@media (max-width: 900px) {
+  .pageHero { padding: 5rem 1.5rem 4rem; }
+  .filterBar { padding: 1rem 1.5rem; }
+  .projectsSection { padding: 2rem 1.5rem; }
+  .projectRow {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1.5rem 0;
+    margin: 0 -1.5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .projectRow::before { display: none; }
+  .rowAbbr { font-size: 10px; }
+  .rowName { font-size: 22px; }
+  .rowName small { font-size: 11px; }
+  .rowStatus { justify-content: flex-start; margin-top: 0.5rem; }
+  .statsRow { padding: 3rem 1.5rem; gap: 3rem; }
+}

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#F9FAFB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F9FAFB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g fill="#8B7CFF" filter="url(#softGlow)">
+    <polygon points="100,100 99.29,109.19 135.36,135.36 109.19,99.29"/>
+    <polygon points="100,100 90.81,99.29 64.64,135.36 100.71,109.19"/>
+    <polygon points="100,100 100.71,90.81 64.64,64.64 90.81,100.71"/>
+    <polygon points="100,100 109.19,100.71 135.36,64.64 99.29,90.81"/>
+  </g>
+  <g fill="#F9FAFB">
+    <polygon points="100,100 110.2,109 185,100 110.2,91"/>
+    <polygon points="100,100 91,110.2 100,185 109,110.2"/>
+    <polygon points="100,100 89.8,91 15,100 89.8,109"/>
+    <polygon points="100,100 109,89.8 100,15 91,89.8"/>
+  </g>
+  <circle cx="100" cy="100" r="20" fill="url(#centerGlow)"/>
+  <circle cx="100" cy="100" r="6.5" fill="#FFFFFF"/>
+</svg>
